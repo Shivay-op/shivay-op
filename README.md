@@ -2,7 +2,7 @@
 # sʜɪᴠᴀʏ - ᴛᴇᴀᴍ
 
 
-<img align="center" alt="Code gif" src="coding-freak.gif" width="100%" />
+<img align="center" alt="Code gif" src="https://raw.githubusercontent.com/SHIVAY-XD/shivay-xd/main/coding-freak.gif" width="100%" />
 
 ## ʜɪɪ ɢᴜʏ's<img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"> ɪ ᴀᴍ ᴍᴇᴛᴇᴏʀɪᴛᴇ✨. 
 
